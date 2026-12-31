@@ -1,6 +1,6 @@
 {
   "name": "create-revturbine",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Scaffold RevTurbine into an app — installs the SDK, pins the CLI, drops a starter Playbook, and installs the Agent Skills.",
   "license": "MIT",
   "repository": {
